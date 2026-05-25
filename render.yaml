@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: jb-holds
+    env: node
+    plan: starter
+    buildCommand: ""
+    startCommand: "node server.js"
+    autoDeploy: true
+    envVars:
+      - key: JB_HOLDS_DEMO_PASSWORD
+        value: demo

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JB Holds</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section id="loginView" class="login-view hidden">
+      <form id="loginForm" class="login-card">
+        <div class="brand-mark">JH</div>
+        <h1>JB Holds</h1>
+        <p>Acceso al dashboard central de control de resultados.</p>
+        <label>Email<input name="email" type="email" value="jose@jbholdings.com" required /></label>
+        <label>Contraseña<input name="password" type="password" value="demo" required /></label>
+        <button type="submit">Entrar</button>
+        <button id="demoLoginButton" class="ghost-button" type="button">Entrar demo sin contraseña</button>
+        <span id="loginMessage" class="item-meta"></span>
+      </form>
+    </section>
+    <aside class="sidebar">
+      <div class="brand-block">
+        <div id="primaryLogo" class="brand-mark">JB</div>
+        <div>
+          <strong id="systemNameSide">JB Holds</strong>
+          <span id="companyNameSide">JB Holdings</span>
+        </div>
+      </div>
+      <nav id="mainNav" class="nav-list"></nav>
+      <div class="sidebar-footer">
+        <span>Usuario activo</span>
+        <select id="activeUser"></select>
+        <button id="logoutButton" class="ghost-button small-button" type="button">Salir</button>
+      </div>
+    </aside>
+
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Sistema operativo ejecutivo</p>
+          <h1 id="systemName">JB Holds</h1>
+          <p id="systemSubtitle">Dashboard central de control de resultados de JB Holdings.</p>
+        </div>
+        <div class="topbar-controls">
+          <label>Semana<input id="weekSelector" type="week" /></label>
+          <label>Marca<select id="brandSelector"></select></label>
+          <label>Sucursal<select id="branchSelector"></select></label>
+          <button id="resetData" class="ghost-button" type="button">Reiniciar demo</button>
+        </div>
+      </header>
+
+      <section id="dashboard" class="view active-view"></section>
+      <section id="captura" class="view"></section>
+      <section id="compromisos" class="view"></section>
+      <section id="riesgos" class="view"></section>
+      <section id="reportes" class="view"></section>
+      <section id="minutas" class="view"></section>
+      <section id="admin" class="view"></section>
+      <section id="auditoria" class="view"></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
